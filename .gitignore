@@ -1,0 +1,9 @@
+# Configurações de ferramentas de Banco de Dados
+.idea/
+*.launch
+*.tmp
+*.log
+
+# Backup e dumps temporários da sua máquina
+*.bak
+*.sql.gz
