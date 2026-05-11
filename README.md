@@ -11,6 +11,7 @@ This project features a comprehensive relational database schema designed for an
 * **Regional Support:** Categorization of stores and condominiums by regional codes (DDD) for scalable management.
 
 ## 🧠 Database Schema
+![Diagrama Entidade-Relacionamento](entity-relationship-diagram.png)
 The database (`mufattron24h`) includes the following core entities:
 * **Customers (cliente):** Personal data and unique identifiers.
 * **Retail Points (mercadinho & condominio):** Store location and inventory capacity.
